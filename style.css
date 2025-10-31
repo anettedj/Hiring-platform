@@ -1,0 +1,1581 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* En-tête */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 50px;
+    text-align: center;
+    background-image:linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)),
+     url('uploads/accueil.jpg');
+}
+
+/* Erreurs */
+.erreur {
+    background-color: #ffcccc;
+    color: #cc0000;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+/* Pied de page */
+footer {
+    background-color:rgba(44, 62, 80, 0.9) ;  
+    color: white;              
+    padding: 10px 20px;        /* Un peu d’espace autour du texte */
+    text-align: center;        /* Centrer le texte */
+    position: relative;        
+    bottom: 0;
+    width: 100%;
+}
+/* Section d’accueil */
+.accueil {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.accueil img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Styles pour la page d'inscription */
+body {
+    background-color: #f9f9f9; /* Fond clair */
+    font-family: Arial, sans-serif;
+}
+
+.formulaire {
+    max-width: none;
+    width: calc(100% - 2cm);
+    margin: 100px 2cm;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.formulaire label {
+    font-size: 18px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.formulaire input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.formulaire input:focus {
+    border-color: #6a0dad; /* Change the border color when focused */
+    outline: none;
+}
+
+.formulaire button {
+    width: 100%;
+    padding: 12px;
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.formulaire button:hover {
+    background-color: #5c0ab1;
+}
+
+.continuer-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #6a0dad;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Style pour les messages d'erreur */
+.error-msg {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+/* Style global pour les messages d'erreur */
+.error-msg {
+    color: red;              /* Texte en rouge pour attirer l'attention */
+    font-size: 14px;         /* Taille de police légèrement plus petite */
+    margin-bottom: 12px;     /* Espacement en bas du message */
+    text-align: center;      /* Centrer le texte */
+    font-weight: bold;       /* Rendre le texte en gras pour plus de visibilité */
+}
+
+/* Style de base du formulaire de connexion */
+.formulaire {
+    max-width: 400px;       /* Limite la largeur du formulaire */
+    margin: 0 auto;         /* Centre le formulaire horizontalement */
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Ombre légère pour un effet de profondeur */
+}
+
+/* Style des champs de formulaire */
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #4CAF50; /* Couleur verte pour le bouton */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%; /* Bouton prend toute la largeur du formulaire */
+}
+
+button:hover {
+    background-color: #45a049; /* Couleur plus foncée au survol */
+}
+/* Conteneur principal pour le formulaire */
+.abonnement {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+/* Titre */
+.abonnement h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Formulaire */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Espacement global réduit */
+    margin-bottom: 20px;
+}
+
+/* Label des champs */
+label {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 5px; /* Un petit espace sous les labels pour lisibilité */
+}
+
+/* Champs de texte (y compris numéro de carte et date d'expiration) */
+input[type="text"],
+input[type="month"],
+select,
+input[type="tel"],  /* Cible également le champ du numéro de carte */
+input[type="password"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box; /* Assure que la largeur inclut le padding et la bordure */
+    margin: 0; /* Retire toute marge par défaut entre les éléments */
+}
+
+/* Champs de texte en focus */
+input[type="text"]:focus,
+input[type="month"]:focus,
+select:focus,
+input[type="tel"]:focus, /* Focus sur numéro de carte */
+input[type="password"]:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Champ readonly (prix total) */
+input[readonly] {
+    background-color: #f9f9f9;
+}
+
+/* Bouton submit */
+button {
+    padding: 15px;
+    background-color: #28a745;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px; /* Espace ajouté seulement au bouton */
+}
+
+/* Bouton au survol */
+button:hover {
+    background-color: #218838;
+}
+
+/* Message d'erreur */
+.error-message {
+    color: red;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Suppression des marges et ajustement d'espacement entre les champs */
+input[type="text"]:nth-of-type(1),
+input[type="tel"]:nth-of-type(1) {
+    margin-bottom: 10px;  /* Enlève l'espacement sous le premier champ "prix" */
+}
+
+/* Ajustement spécifique pour le numéro de carte */
+input[type="tel"] {
+    width: 100%; /* Assure que le champ pour le numéro de carte occupe toute la largeur */
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 10px;  /* Réduit l'écart entre le numéro de carte et le suivant */
+}
+
+/* Assurer une largeur uniforme pour tous les champs */
+input[type="text"], input[type="month"], select, input[type="tel"], input[type="password"], button {
+    width: 100%;
+}
+/* Container principal avec menu latéral */
+.recruteur-container {
+    display: flex;
+    min-height: 80vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Menu latéral */
+.recruteur-sidebar {
+    width: 250px;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.recruteur-sidebar h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.recruteur-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.recruteur-sidebar li {
+    margin-bottom: 15px;
+}
+
+.recruteur-sidebar a {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+.recruteur-sidebar a:hover {
+    color: #0056b3;
+}
+
+/* Contenu principal */
+.recruteur-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.recruteur-content h2 {
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.recruteur-content p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.recruteur-content img {
+    width: 500px; /* ou 50%, ou max-width: 100%; selon ce que tu veux */
+    height: auto;
+    display: block;
+    margin-top: 20px;
+}
+
+.recruteur-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #343a40;
+    padding: 20px;
+    color: white;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 50%;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #5cb85c;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #4cae4c;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 10px 0;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #495057;
+    border-radius: 5px;
+}
+
+.content {
+    flex: 1;
+    padding: 30px;
+    background-color: #f8f9fa;
+}
+
+.content h2 {
+    margin-bottom: 20px;
+}
+
+.content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+/* Conteneur général */
+.recruteur-container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* Colonne gauche (menu) */
+.sidebar {
+    width: 250px;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Boutons ou liens du menu */
+.sidebar a {
+    display: block;
+    padding: 12px;
+    margin-bottom: 12px;
+    background-color: purple;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar a:hover {
+    background-color:#0d7aad;
+}
+
+/* Colonne droite (contenu principal) */
+.main-content {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Formulaires */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+form button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #218838;
+}
+
+/* Tableaux (liste de candidats, etc.) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+.success-message {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.error-message {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Centrer la page de confirmation */
+.confirmation-paiement {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Titre principal */
+.confirmation-paiement h2 {
+    font-size: 24px;
+    color: #28a745;
+    margin-bottom: 20px;
+}
+
+/* Section récapitulatif paiement */
+.recapitulatif {
+    margin-bottom: 20px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+/* Sous-titres de chaque section */
+.recapitulatif h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Informations affichées */
+.recapitulatif p {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+}
+
+/* Bouton de retour */
+.retour-bouton {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 5px;
+    text-decoration: none;
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.retour-bouton:hover {
+    background-color: #0056b3;
+}
+
+/* Message d'erreur */
+.error-message {
+    color: red;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 20px;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: #2c3e50;
+}
+
+form {
+    background-color: #fff;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px 0 20px;
+    color: #2c3e50;
+}
+
+table {
+    width: 90%;
+    margin: 0 auto 40px;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #e9f5ff;
+}
+/* Style du conteneur principal */
+.container {
+    display: flex;
+    margin: 20px;
+}
+
+/* Menu latéral */
+.sidebar {
+    width: 220px;
+    background-color: #f1f1f1;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Zone de contenu principal */
+.content {
+    flex-grow: 1;
+    padding: 20px;
+
+}
+
+/* Champ de saisie pour le domaine */
+form input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    margin-right: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Bouton de recherche */
+form button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* Bloc pour chaque offre */
+.offre {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+/*page_candidat
+/* Style pour le message quand aucune offre n'est trouvée */
+.message-no-offer {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+    position: relative;
+}
+
+/* Style pour la croix */
+.close-btn {
+    color: #721c24;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+}
+
+/* Lorsque la croix est cliquée, on fait disparaître le message */
+.close-btn:hover {
+    color: #f5c6cb;
+}
+/* Formulaire de recherche */
+form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+/* Tableau des offres */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+    font-size: 16px;
+}
+
+table th {
+    background-color: #f4f4f4;
+}
+
+table td a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+table td a:hover {
+    text-decoration: underline;
+}
+
+/* Message lorsqu'aucune offre n'est trouvée */
+.message-no-offer {
+    background-color: #ffdddd;
+    color: #d8000c;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.message-no-offer p {
+    margin: 0;
+}
+
+.message-no-offer .close-btn {
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    color: #d8000c;
+    cursor: pointer;
+}
+
+.message-no-offer .close-btn:hover {
+    color: #b20000;
+}
+form {
+    width: 60%;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+form {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #3498db;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+/* Style général pour le formulaire */
+form {
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre du formulaire */
+h2 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Champs de saisie */
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+    height: 150px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 8px;
+    display: inline-block;
+    color: #333;
+}
+
+/* Bouton de soumission */
+button[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+/* Changement de couleur pour le bouton au survol */
+button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+/* === STYLES POUR voir_offres_recruteur.php === */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: #333;
+}
+
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table th,
+table td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #2e86de;
+    color: white;
+    font-weight: bold;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+a {
+    color: #2e86de;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Lien de retour */
+a.retour {
+    display: block;
+    width: max-content;
+    margin: 20px auto;
+    padding: 10px 15px;
+    background-color: #2e86de;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+}
+/* Nouveau style pour inscription.php - Champs recruteur */
+
+/* Masquer les champs de recruteur par défaut */
+#recruteurFields {
+    display: none;
+    margin-top: 0; /* Pas de marge au-dessus des champs */
+}
+
+/* Style des labels et champs de texte pour le recruteur */
+#recruteurFields label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0; /* Pas d'espace entre le label et le champ */
+}
+
+#recruteurFields input {
+    width: 100%;
+    padding: 6px; /* Espacement interne des champs */
+    margin-bottom: 0; /* Aucun espace entre les champs */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Style pour les champs de rôle */
+input[type="radio"] {
+    margin-right: 5px;
+    margin-bottom: 0; /* Aucun espace sous les boutons radio */
+}
+
+/* Style pour le formulaire */
+.formulaire {
+    width: 100%;
+    max-width: 500px; /* Largeur maximale du formulaire */
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Réduire l'espacement global entre les champs */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0; /* Aucun espace entre les champs */
+}
+
+input[type="text"], input[type="email"], input[type="password"], input[type="radio"], button {
+    font-size: 14px; /* Taille des caractères ajustée pour être plus compacte */
+    line-height: 1.2;
+    margin-bottom: 0; /* Aucun espace sous chaque champ */
+}
+
+.message-succes {
+    background-color: #e6ffee;
+    border: 1px solid #4CAF50;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #2e7d32;
+    font-weight: bold;
+    position: relative;
+}
+
+.btn-retour-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    margin-right: 2cm; /* Un peu d'espace au-dessus pour ne pas coller au tableau */
+}
+
+.btn-retour-container a {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-retour-container a:hover {
+    background-color: #388e3c;
+}
+.message-erreur {
+    background-color: #ffe6e6;
+    border: 1px solid #f44336;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #b71c1c;
+    font-weight: bold;
+}
+.recruteur-content h2 {
+    text-align: left;
+    margin-left: 20px; /* ou ajuste la valeur selon le décalage souhaité */
+}
+/*style pour supprimer offre*/
+.message-succes {
+    background-color: #e6ffee;
+    border: 1px solid #4CAF50;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #2e7d32;
+    font-weight: bold;
+    text-align: center;
+}
+.btn-retour-container {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.btn-retour {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-retour:hover {
+    background-color: #388e3c;
+}
+/* ==== Style pour page_recruteur.php ==== */
+.recruteur-content h2 {
+    color: #2e7d32; /* Vert foncé */
+    font-size: 28px; /* Plus grand */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#merci-message {
+    font-size: 30px; /* Taille de police plus grande pour le message */
+    color: #333; /* Couleur du texte en vert */
+    font-weight: bold; /* Mettre le texte en gras */
+    margin-top: 20px; /* Un peu d'espace au-dessus du message */
+    text-align: left; /* Aligner le texte à gauche */
+    margin-left: 0; /* Pas de marge à gauche, pousse le texte contre le bord */
+}
+form input[type="text"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #004d99;
+}
+/* postuler.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    color: #333;
+    text-align: center;
+}
+
+.offre-details {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 800px;
+}
+
+.offre-details p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: auto;
+    margin: 30px auto;
+}
+
+label {
+    font-size: 16px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+input[type="file"] {
+    margin-bottom: 20px;
+    display: block;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.btn-retour-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-retour {
+    text-decoration: none;
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.btn-retour:hover {
+    background-color: #218838;
+}
+/* ---- Bouton retour ---- */
+.btn-retour-container {
+    margin-top: 30px;
+}
+
+.btn-retour {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-retour:hover {
+    background-color: #0056b3;
+}
+
+form .btn-deconnexion {
+    background-color: #f44336;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: backgroung-color 0.3s ease;
+    width: fit-content;
+    margin-top: 0;
+    margin-left:auto;
+}
+
+form .btn-deconnexion:hover {
+    background-color: #d32f2f
+}
+
+/*background-image: url('uploads/fond.jpg');
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;*/
+.titre-emploi {
+    text-align: center;
+    background-color: rgba(144, 238, 144, 0.3);
+    padding: 10px;
+    color: black;
+    border-radius: 8px;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.texte-secteur {
+    text-align: left;
+    color: #555;
+    margin-top: 10px;
+    margin-bottom: 15px;
+   /* font-weight: bold;*/
+   margin-left: 1cm;
+}
+.sous-texte {
+    font-size: 18px;
+    font-weight: normal;
+    color: #555;
+}
+.hero-section {
+    background-image: linear-gradient(rgba(44,62,80,0.8), rgba(44,62,80,0.8)), url('uploads/fond1.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px 60px;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.nav-links {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
+
+.nav-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #1abc9c;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 20px;
+}
+/* HERO */
+.hero-section {
+    background-image: linear-gradient(rgba(44,62,80,0.8), rgba(44,62,80,0.8)), url('uploads/accueil.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 18px;
+}
+
+/* AVANTAGES */
+.avantages {
+    background-color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.avantage-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+    width: 280px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* COMMENT ÇA MARCHE */
+.fonctionnement {
+    background-color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.fonctionnement h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.etapes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.etape {
+    background-color: #f9f9f9;
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* TÉMOIGNAGES */
+.temoignages {
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.avis {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.avis-item {
+    background-color: rgb(160, 233, 221);
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+    font-style: italic;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* FOOTER PROMO */
+.footer-promo {
+    background-color:rgba(44, 62, 80, 0.9);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-promo h2 {
+    margin-bottom: 10px;
+}
+
+.footer-promo a.cta-btn {
+    background-color: #1abc9c;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.footer-promo a.cta-btn:hover {
+    background-color: #16a085;
+}
+
+.header1 {
+    color: #f1f1f1;
+    font-size: 18px;
+}
+/*rgba(44, 62, 80, 0.9)*/
+.commencer {
+    color: white;
+}
